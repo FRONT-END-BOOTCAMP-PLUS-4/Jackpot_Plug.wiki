@@ -72,9 +72,7 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 |hotfix|hotfix/이슈번호 hotfix/#911|main에 병합|
 ## Lint 규칙
 ### 주요 규칙
-* 오직 single quote 만 사용합니다.
 * var 는 사용하지 않습니다.
-* 키워드 다음엔 스페이스 하나를 띄워주세요.
 * 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
 * 위 링크의 룰에서 예외인 경우입니다. 
 
@@ -84,6 +82,9 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 * camelCase
 ## 파일 & 생성자 이름
 * 컴포넌트 파일 : PascalCase
+## 클래스 & 아이디 이름
+* kebab case
+
 
 * others : camelCase
 ## node & npm 버전 통일
