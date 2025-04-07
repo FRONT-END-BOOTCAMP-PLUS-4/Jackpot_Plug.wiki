@@ -54,12 +54,14 @@ ex) feat/login -> dev
 
 리뷰어가 특별히 봐주었으면 하는 부분이 있다면 작성해주세요
 ex) 메서드 XXX의 이름을 더 잘 짓고 싶은데 혹시 좋은 명칭이 있을까요?
-브랜치 이름 형식
-종류    사용패턴    특징
-main    main    프로덕션 스냅샷 가장 최신의 배포된 버전
-develop    dev    릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정
-feature    feature 이슈번호-이름 feature/1-branch-name    develop에 병합
-hotfix    hotfix/이슈번호 hotfix/#911    main에 병합
+
+|종류|사용패턴|특징|
+|------|---|---|
+|main|main|프로덕션 스냅샷 가장 최신의 배포된 버전|
+|develop|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
+|feature|feature 이슈번호-이름 feature/1-branch-name|develop에 병합|
+|hotfix|hotfix/이슈번호 hotfix/#911|main에 병합|
+
 Lint 규칙
 주요 규칙
 오직 single quote 만 사용합니다.
