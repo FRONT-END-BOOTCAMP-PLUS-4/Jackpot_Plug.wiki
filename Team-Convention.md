@@ -92,6 +92,8 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 * 컴포넌트 파일 : PascalCase
 ## 클래스 & 아이디 이름
 * kebab case
+## 이미지 파일 
+* kebab case
 
 
 * others : camelCase
