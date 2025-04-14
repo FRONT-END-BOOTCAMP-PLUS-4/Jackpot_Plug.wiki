@@ -76,7 +76,7 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 |------|---|---|
 |main|main|프로덕션 스냅샷 가장 최신의 배포된 버전|
 |develop|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
-|feature|PLUG-00(지라 이슈번호)-기능명(한단어, 카멜표기법) / PLUG-44-ListComponent|develop에 병합|
+|feature|PLUG-00(지라 이슈번호)-기능명(한단어, PascalCase) / PLUG-44-ListComponent|develop에 병합|
 |hotfix|hotfix/이슈번호 hotfix/#911|main에 병합|
 ## Lint 규칙
 ### 주요 규칙
