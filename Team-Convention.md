@@ -91,9 +91,9 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 ## 파일 & 생성자 이름
 * 컴포넌트 파일 : PascalCase
 ## 클래스 & 아이디 이름
-* snake case
+* snake_case
 ## 이미지 파일 
-* kebab case
+* kebab-case
 * others : camelCase
 ## 스타일시트
 * module.scss 형태로 사용합니다.
