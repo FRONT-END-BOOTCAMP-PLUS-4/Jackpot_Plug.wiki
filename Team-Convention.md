@@ -94,11 +94,12 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 * snake case
 ## 이미지 파일 
 * kebab case
+* others : camelCase
 ## 스타일시트
 * module.scss 형태로 사용합니다.
 
 
-* others : camelCase
+
 ## node & npm 버전 통일
 * node : v22.14.0
 * npm : v10.9.2
