@@ -76,7 +76,7 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 |------|---|---|
 |main|main|프로덕션 스냅샷 가장 최신의 배포된 버전|
 |develop|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정|
-|feature|feature 이슈번호-이름 feature/1-branch-name|develop에 병합|
+|feature|PLUG-00 지라 이슈번호|develop에 병합|
 |hotfix|hotfix/이슈번호 hotfix/#911|main에 병합|
 ## Lint 규칙
 ### 주요 규칙
@@ -91,9 +91,11 @@ ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 
 ## 파일 & 생성자 이름
 * 컴포넌트 파일 : PascalCase
 ## 클래스 & 아이디 이름
-* kebab case
+* snake case
 ## 이미지 파일 
 * kebab case
+## 스타일시트
+* module.scss 형태로 사용합니다.
 
 
 * others : camelCase
